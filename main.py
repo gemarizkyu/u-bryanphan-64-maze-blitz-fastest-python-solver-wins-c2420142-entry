@@ -134,8 +134,8 @@ def solve_batch(data):
 
 
 def main():
-    in_dir = os.environ.get('MAZE_INPUT_DIR', '/input')
-    out_dir = os.environ.get('MAZE_OUTPUT_DIR', '/output')
+    in_dir = os.environ.get('MAKEFUN_INPUT_DIR', '/input')
+    out_dir = os.environ.get('MAKEFUN_OUTPUT_DIR', '/output')
     names = sorted(os.listdir(in_dir))
     name = next((n for n in names if n.endswith('.in')), names[0])
     with open(os.path.join(in_dir, name), 'rb') as fh:
